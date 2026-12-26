@@ -180,7 +180,7 @@
         <article class="service" data-reveal>
           <h3 id="svc-web">Website Creation</h3>
           <p>Custom, mobile-friendly sites designed to build trust and turn visitors into leads.</p>
-          <a class="service-rate" href="#plan-web-mo" aria-describedby="svc-web"><span class="rate-amount">$100–$150<small>/mo</small></span><span class="rate-note">+$100 one-time signup fee</span><span class="sr-only"> (see plan)</span></a>
+          <a class="service-rate" href="#plan-web-mo" aria-describedby="svc-web"><span class="rate-amount">$50<small>/mo</small></span><span class="rate-note">+$100 one-time setup · domain billed yearly</span><span class="sr-only"> (see plan)</span></a>
         </article>
         <article class="service" data-reveal>
           <h3 id="svc-social">Social Media</h3>
@@ -230,8 +230,8 @@
                 <td class="corner"></td>
                 <th scope="col">
                   <h3 class="plan-name" id="plan-web-mo">Website Creation</h3>
-                  <p class="bill-mo plan-price">$100–$150<small>/mo</small><span class="plan-note">+$100 one-time signup fee</span></p>
-                  <p class="bill-yr plan-price" id="plan-web-yr">$1,000<small>/yr</small><span class="plan-note">Annual website service</span></p>
+                  <p class="bill-mo plan-price">$50<small>/mo</small><span class="plan-note">+$100 one-time setup · + domain, billed yearly at cost</span></p>
+                  <p class="bill-yr plan-price" id="plan-web-yr">$500<small>/yr</small><span class="plan-note">Setup included, 2 months free · + domain at cost</span></p>
                 </th>
                 <th scope="col">
                   <h3 class="plan-name" id="plan-social-mo">Social Media Maintenance</h3>
@@ -291,10 +291,16 @@
       <div class="price-heading" data-reveal><h3>One-time services</h3><span>One payment</span></div>
       <ul class="onetime" data-reveal>
         <li class="onetime-item">
-          <h4 id="plan-signup">Website Signup</h4>
-          <p class="onetime-note">Onboarding and setup fee</p>
+          <h4 id="plan-signup">Website Setup</h4>
+          <p class="onetime-note">One-time setup for the monthly website plan</p>
           <p class="onetime-price">$100</p>
-          <button class="btn ghost pay" type="button" data-payment="websiteSignup" aria-describedby="plan-signup">Pay Signup Fee <span class="i-ext" aria-hidden="true"></span></button>
+          <button class="btn ghost pay" type="button" data-payment="websiteSignup" aria-describedby="plan-signup">Pay Setup Fee <span class="i-ext" aria-hidden="true"></span></button>
+        </li>
+        <li class="onetime-item">
+          <h4 id="plan-web-once">Website, one-time build</h4>
+          <p class="onetime-note">Built and handed over to you, with 30 days of changes after launch · + domain at cost</p>
+          <p class="onetime-price">$600</p>
+          <button class="btn ghost pay" type="button" data-payment="websiteOneTime" aria-describedby="plan-web-once">Purchase <span class="i-ext" aria-hidden="true"></span></button>
         </li>
         <li class="onetime-item">
           <h4 id="plan-social-setup">Social Media Creation</h4>
@@ -309,7 +315,7 @@
           <button class="btn ghost pay" type="button" data-payment="logo" aria-describedby="plan-logo">Purchase <span class="i-ext" aria-hidden="true"></span></button>
         </li>
       </ul>
-      <p class="fine">Prices are in USD. Monthly website price depends on scope. Confirm deliverables and any setup fees before purchase. Advertising media budgets are billed separately. Payments are processed securely by Stripe.</p>
+      <p class="fine">Prices are in USD. Website plans don&rsquo;t include the domain name: it&rsquo;s registered in your name and billed yearly at its actual cost (most .com domains are about $15&ndash;25 a year). Confirm deliverables and any setup fees before purchase. Advertising media budgets are billed separately. Payments are processed securely by Stripe.</p>
     </div>
   </section>
 
@@ -389,6 +395,6 @@
   <button class="toast-close" id="toastClose" type="button" aria-label="Dismiss notification" hidden><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></svg></button>
 </div>
 
-<script src="wave-bg.js?v=20261027b" defer></script><script src="script.js?v=20261027b" defer></script>
+<script src="wave-bg.js?v=20261027b" defer></script><script src="script.js?v=20261228a" defer></script>
 </body>
 </html>

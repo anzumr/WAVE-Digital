@@ -18,13 +18,14 @@ const CONFIG = {
   // Test-mode links ("https://buy.stripe.com/test_...") work too, for trying it out first.
   // Leave a value empty ("") and that button asks the visitor to contact you instead.
   payments: {
-    websiteMonthly: "",   // Website Creation, $100–$150/mo   (recurring, monthly)
+    websiteMonthly: "",   // Website Creation, $50/mo         (recurring, monthly)
     socialMonthly: "",    // Social Media Maintenance, $100/mo (recurring, monthly)
     adsMonthly: "",       // Advertising, $150/mo              (recurring, monthly)
     bundleMonthly: "",    // Full WAVE Package, $350/mo        (recurring, monthly)
-    websiteYearly: "",    // Website Creation, $1,000/yr       (recurring, yearly)
+    websiteYearly: "",    // Website Creation, $500/yr         (recurring, yearly)
     bundleYearly: "",     // Full WAVE Package, $3,000/yr      (recurring, yearly)
-    websiteSignup: "",    // Website Signup, $100              (one-time)
+    websiteSignup: "",    // Website Setup, $100               (one-time)
+    websiteOneTime: "",   // Website one-time build, $600      (one-time)
     socialSetup: "",      // Social Media Creation, $350       (one-time)
     logo: ""              // Logo / Rebranding, $250           (one-time)
   },
@@ -403,7 +404,7 @@ const CONFIG = {
   var serviceSelect = document.getElementById("service");
   // pre-select the matching service in the contact form when checkout isn't set up yet
   var PAYMENT_SERVICE = {
-    websiteMonthly: "Website Creation", websiteYearly: "Website Creation", websiteSignup: "Website Creation",
+    websiteMonthly: "Website Creation", websiteYearly: "Website Creation", websiteSignup: "Website Creation", websiteOneTime: "Website Creation",
     socialMonthly: "Social Media", socialSetup: "Social Media",
     adsMonthly: "Advertising",
     bundleMonthly: "Full WAVE Package", bundleYearly: "Full WAVE Package",
