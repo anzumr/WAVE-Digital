@@ -22,7 +22,7 @@ const CONFIG = {
     socialMonthly: "",    // Social Media Maintenance, $100/mo (recurring, monthly)
     adsMonthly: "",       // Advertising, $150/mo              (recurring, monthly)
     bundleMonthly: "",    // Full WAVE Package, $350/mo        (recurring, monthly)
-    websiteYearly: "",    // Website Creation, $500/yr         (recurring, yearly)
+    websiteYearly: "",    // Website Creation, $450/yr         (recurring, yearly)
     bundleYearly: "",     // Full WAVE Package, $3,000/yr      (recurring, yearly)
     websiteSignup: "",    // Website Setup, $100               (one-time)
     websiteOneTime: "",   // Website one-time build, $600      (one-time)

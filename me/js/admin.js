@@ -5,7 +5,7 @@
 
   W.PLANS = [
     ['Website Creation', 'monthly', 50], ['Social Media Maintenance', 'monthly', 100], ['Advertising', 'monthly', 150],
-    ['Full WAVE Package', 'monthly', 350], ['Website Creation (yearly)', 'yearly', 41.67], ['Full WAVE Package (yearly)', 'yearly', 250],
+    ['Full WAVE Package', 'monthly', 350], ['Website Creation (yearly)', 'yearly', 37.5], ['Full WAVE Package (yearly)', 'yearly', 250],
     ['Website one-time build', 'one_time', 0], ['Logo / Rebranding', 'one_time', 0], ['Business Advice', 'none', 0]
   ];
   var CYCLES = [['monthly', 'Monthly'], ['yearly', 'Yearly'], ['one_time', 'One-time'], ['none', 'No billing']];
