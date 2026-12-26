@@ -229,7 +229,8 @@ h3,h4{letter-spacing:-.01em}
 .pillar p{margin:0;color:var(--muted);font-size:16px;line-height:1.5}
 
 /* ---------- portfolio ---------- */
-.portfolio-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:48px}
+.portfolio-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:48px}
+@media(max-width:1050px){.portfolio-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .project{position:relative;display:flex;flex-direction:column;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--panel);transition:border-color .2s}
 @media (hover:hover){.project:hover{border-color:rgba(112,229,242,.7)}}
 .project-visual{height:320px;position:relative;overflow:hidden;padding:22px 26px;isolation:isolate}
@@ -258,8 +259,19 @@ h3,h4{letter-spacing:-.01em}
 .project-arrow .i-ext{width:18px;height:18px}
 @media (hover:hover){.project:hover .project-arrow{background:var(--cyan);color:var(--ink);transform:translate(2px,-2px)}}
 
+/* live-site thumbnails: a screenshot of the client's whole page; on hover the card lifts and the page scrolls by */
+.site-card{transition:border-color .2s,transform .35s var(--ease),box-shadow .35s var(--ease)}
+.site-thumb{position:relative;height:320px;overflow:hidden;background:#0b1a28}
+.site-thumb::after{content:"";position:absolute;inset:auto 0 0;height:48px;background:linear-gradient(transparent,rgba(9,30,48,.55));pointer-events:none}
+.site-thumb img{display:block;width:100%;height:auto;transform:translateY(0);transition:transform .7s var(--ease);will-change:transform}
+@media (hover:hover){
+  .site-card:hover,.site-card:focus-visible{transform:translateY(-8px) scale(1.025);box-shadow:0 28px 60px -24px rgba(0,0,0,.75);z-index:2}
+}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+  .site-card:hover .site-thumb img,.site-card:focus-visible .site-thumb img{transform:translateY(calc(-100% + 320px));transition:transform var(--scroll-time,10s) linear .3s}
+}
 /* call-to-action tile (an invitation to get in touch, not a client) */
-.project-cta{grid-column:1/-1;flex-direction:row;align-items:center;justify-content:space-between;gap:28px;min-height:196px;padding:36px 40px;background:linear-gradient(120deg,#071a2b,#082238)}
+.project-cta{flex-direction:column;align-items:flex-start;justify-content:space-between;gap:24px;min-height:196px;padding:36px 32px;background:linear-gradient(120deg,#071a2b,#082238)}
 .project-cta .cta-body{position:relative;z-index:1;max-width:620px}
 .project-cta h3{font-size:clamp(26px,2.8vw,34px);font-weight:700;line-height:1.15;letter-spacing:-.025em;margin:0 0 10px}
 .project-cta .cta-line{margin:0;color:var(--muted);font-size:16px;line-height:1.6}
@@ -560,6 +572,7 @@ h3,h4{letter-spacing:-.01em}
   .section-label{margin-bottom:32px}
   .portfolio-grid{grid-template-columns:1fr}
   .project-visual{height:280px}
+  .site-thumb{height:280px}
   .project-cta{flex-direction:column;align-items:flex-start;padding:28px 24px;gap:22px;min-height:0}
   .cta-tag{top:auto;bottom:48px;right:24px}
   .cta-mark{right:-4px;width:220px;top:auto;bottom:-40px;transform:rotate(-8deg)}
