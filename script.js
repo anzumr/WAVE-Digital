@@ -27,7 +27,7 @@ const CONFIG = {
     websiteSignup: "",    // Website Setup, $100               (one-time)
     websiteOneTime: "",   // Website one-time build, $600      (one-time)
     socialSetup: "",      // Social Media Creation, $350       (one-time)
-    logo: ""              // Logo / Rebranding, $250           (one-time)
+    logo: ""              // Logo / Rebranding, $100           (one-time)
   },
   stripe: {
     // The login link of Stripe's customer portal (Settings > Billing > Customer portal), e.g.
